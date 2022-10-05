@@ -1,0 +1,3 @@
+It seems that the list `output.txt` in [/excursions/kemingwords](https://github.com/christianp/excursions/kemingwords/) is just what one gets by replacing any `"m"` in the list of common words (`'../dictionaries/2of12.txt'` in the code) by `"rn"`.
+
+But there are other "kemingwords", for example, "ol" or "cl" could become "d" (thus, "clear" => "dear"), or "lo" could become "b" (e.g., "looney" => "boney").
